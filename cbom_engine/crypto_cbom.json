@@ -1,0 +1,31 @@
+{
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "serialNumber": "urn:uuid:013a2135-c0c0-40c3-bd0f-0cfa7c75c633",
+    "version": 1,
+    "metadata": {
+        "timestamp": "2026-12-19T07:51:23.763776+00:00",
+        "tools": [
+            {
+                "vendor": "CryptoBOM-Guard",
+                "name": "CBOM Engine",
+                "version": "1.0.0"
+            }
+        ]
+    },
+    "components": [
+        {
+            "type": "cryptographic-asset",
+            "bom-ref": "crypto/algorithm/aes-256",
+            "name": "AES-256",
+            "cryptoProperties": {
+                "assetType": "algorithm",
+                "algorithmProperties": {
+                    "primitive": "block-cipher",
+                    "parameterSetIdentifier": "256",
+                    "executionEnvironment": "software-plain-ram"
+                }
+            }
+        }
+    ]
+}
