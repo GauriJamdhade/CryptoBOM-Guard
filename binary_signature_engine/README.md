@@ -1,4 +1,22 @@
-# CryptoBOM-Guard – Binary Signature Engine
+## Signature Categories
+
+| Signature | Category |
+|---|---|
+| AES S-Box | INFORMATIONAL |
+| SHA-256 Constant | INFORMATIONAL |
+| MD5 Constant | REVIEW REQUIRED |
+
+These categories are preliminary indicators, not a complete security assessment.o
+
+## Signature Categories
+
+| Signature | Category |
+|---|---|
+| AES S-Box | INFORMATIONAL |
+| SHA-256 Constant | INFORMATIONAL |
+| MD5 Constant | REVIEW REQUIRED |
+
+These categories are preliminary indicators, not a complete security assessment.# CryptoBOM-Guard – Binary Signature Engine
 
 ## Project Overview
 The Binary Signature Engine is a part of the CryptoBOM-Guard project. It scans binary files to identify selected cryptographic byte patterns.
@@ -37,3 +55,13 @@ This engine uses basic byte-pattern matching. A detected signature is only an in
 
 ## Project
 **CryptoBOM-Guard: Automated Cryptographic Inventory & Crypto-Agility Engine**
+
+## Signature Categories
+
+| Signature | Category |
+|---|---|
+| AES S-Box | INFORMATIONAL |
+| SHA-256 Constant | INFORMATIONAL |
+| MD5 Constant | REVIEW REQUIRED |
+
+These categories are preliminary indicators, not a complete security assessment.
